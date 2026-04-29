@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #2563eb;
+  --text-dark: #1e293b;
+  --text-gray: #64748b;
+  --bg: #ffffff;
+  --light-bg: #f1f5f9;
+  --stat-pill: #DBEAFE;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--text-dark);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.section-wrap {
+  @apply mx-auto w-full max-w-[1240px] px-4 md:px-6;
+}
+
+.blue-rings {
+  background-image:
+    radial-gradient(circle at 12% 24%, rgba(255, 255, 255, 0.14) 0, rgba(255, 255, 255, 0.14) 90px, transparent 92px),
+    radial-gradient(circle at 82% 74%, rgba(255, 255, 255, 0.1) 0, rgba(255, 255, 255, 0.1) 120px, transparent 122px);
+}
+
+.hero-fade::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to right, rgba(239, 246, 255, 0.02), rgba(239, 246, 255, 0.38));
+}
+
+.stat-pill {
+  @apply inline-flex items-center justify-center rounded-full px-7 py-4;
+  background: var(--stat-pill);
+}
